@@ -1,0 +1,151 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "brand": {
+    "name": "Cihan Media Group",
+    "aka": "Cihan Media Communications",
+    "url": "https://cihanmediacomms.com",
+    "description": "Growth PR & Digital Communications Agency",
+    "tagline": "Put Insights into Actions"
+  },
+  "color": {
+    "brand": {
+      "orange": {
+        "$value": "#FF8C24",
+        "$type": "color",
+        "$description": "Primary brand orange — accent text, highlights, active states"
+      },
+      "orange-deep": {
+        "$value": "#FF733B",
+        "$type": "color",
+        "$description": "Deeper orange — hover states, secondary accents"
+      },
+      "black": {
+        "$value": "#090F32",
+        "$type": "color",
+        "$description": "Brand black — headings, buttons, nav"
+      },
+      "gold": {
+        "$value": "#FFCD45",
+        "$type": "color",
+        "$description": "Gold — badges, recognition, rating elements"
+      },
+      "blue": {
+        "$value": "#007BFF",
+        "$type": "color",
+        "$description": "Blue — links, info states, checkmarks"
+      },
+      "violet": {
+        "$value": "#6A45FF",
+        "$type": "color",
+        "$description": "Violet — service icon backgrounds, decorative"
+      },
+      "pink": {
+        "$value": "#FF1292",
+        "$type": "color",
+        "$description": "Pink — decorative dots, animated elements"
+      },
+      "green": {
+        "$value": "#00C851",
+        "$type": "color",
+        "$description": "Green — success states, decorative diamond shapes"
+      }
+    },
+    "css-variables": {
+      "--text-color": { "$value": "#48494E", "$type": "color", "$description": "Body text color" },
+      "--heading": { "$value": "#090F32", "$type": "color", "$description": "Heading text color" },
+      "--prime-one": { "$value": "#FF8C24", "$type": "color", "$description": "Primary orange" },
+      "--prime-two": { "$value": "#FF733B", "$type": "color", "$description": "Deep orange" },
+      "--prime-three": { "$value": "#6A45FF", "$type": "color", "$description": "Violet" },
+      "--prime-four": { "$value": "#FFCD45", "$type": "color", "$description": "Gold" },
+      "--prime-five": { "$value": "#007BFF", "$type": "color", "$description": "Blue" },
+      "--prime-six": { "$value": "#FFD338", "$type": "color", "$description": "Yellow-gold" },
+      "--prime-seven": { "$value": "linear-gradient(-90deg, #FF7DF2 0%, #FF275B 100%)", "$type": "gradient", "$description": "Pink-to-red gradient" },
+      "--prime-eight": { "$value": "#FFED4E", "$type": "color", "$description": "Bright yellow" },
+      "--prime-nine": { "$value": "#FF1292", "$type": "color", "$description": "Hot pink" },
+      "--prime-ten": { "$value": "#FF733B", "$type": "color", "$description": "Deep orange (alias)" },
+      "--prime-eleven": { "$value": "#FFCE4C", "$type": "color", "$description": "Gold variant" },
+      "--prime-twelve": { "$value": "#FFE500", "$type": "color", "$description": "Pure yellow" }
+    },
+    "surface": {
+      "background": { "$value": "#FFFFFF", "$type": "color", "$description": "Page background" },
+      "mint-light": { "$value": "#F5FFF5", "$type": "color", "$description": "rgb(245,255,245) — light mint section bg" },
+      "mint": { "$value": "#E8FAF3", "$type": "color", "$description": "rgb(232,250,243) — mint/seafoam section bg" }
+    },
+    "semantic": {
+      "text": { "$value": "#48494E", "$type": "color", "$description": "Default body text" },
+      "heading": { "$value": "#090F32", "$type": "color", "$description": "Heading text" },
+      "heading-alt": { "$value": "#000000", "$type": "color", "$description": "Black headings (h2)" },
+      "link": { "$value": "#48494E", "$type": "color", "$description": "Default link color (inherits body text)" },
+      "link-hover": { "$value": "#FF8C24", "$type": "color", "$description": "Link hover — brand orange" },
+      "success": { "$value": "#00C851", "$type": "color" },
+      "info": { "$value": "#007BFF", "$type": "color" },
+      "warning": { "$value": "#FFCD45", "$type": "color" },
+      "destructive": { "$value": "#FF275B", "$type": "color" }
+    }
+  },
+  "gradient": {
+    "pink-red": {
+      "$value": "linear-gradient(-90deg, #FF7DF2 0%, #FF275B 100%)",
+      "$type": "gradient",
+      "$description": "Pink to red — decorative, accent elements"
+    },
+    "orange-warm": {
+      "$value": "linear-gradient(135deg, #FF8C24, #FF733B)",
+      "$type": "gradient",
+      "$description": "Warm orange — CTA hover, highlight underlines"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": { "$value": "gordita, system-ui, -apple-system, sans-serif", "$type": "fontFamily", "$description": "Used for both headings and body text" },
+      "display": { "$value": "recoleta, Georgia, serif", "$type": "fontFamily", "$description": "Available for editorial/display use" },
+      "accent": { "$value": "eustache, cursive", "$type": "fontFamily", "$description": "Script/handwritten accent font" },
+      "handwritten": { "$value": "noteworthy, cursive", "$type": "fontFamily", "$description": "Casual handwritten accent" }
+    },
+    "heading": {
+      "h1": { "fontSize": "42px", "fontWeight": "700", "lineHeight": "1.2", "fontFamily": "gordita" },
+      "h2": { "fontSize": "35px", "fontWeight": "700", "lineHeight": "1.25", "fontFamily": "gordita" },
+      "h3": { "fontSize": "24px", "fontWeight": "700", "lineHeight": "1.3", "fontFamily": "gordita" },
+      "h4": { "fontSize": "20px", "fontWeight": "600", "lineHeight": "1.4", "fontFamily": "gordita" }
+    },
+    "body": {
+      "default": { "fontSize": "16px", "fontWeight": "400", "lineHeight": "1.6", "color": "#48494E" },
+      "medium": { "fontSize": "16px", "fontWeight": "500", "lineHeight": "1.6" },
+      "small": { "fontSize": "14px", "fontWeight": "400", "lineHeight": "1.5" },
+      "caption": { "fontSize": "12px", "fontWeight": "400", "lineHeight": "1.4" }
+    }
+  },
+  "spacing": {
+    "xs": { "$value": "4px", "$type": "dimension" },
+    "sm": { "$value": "8px", "$type": "dimension" },
+    "md": { "$value": "16px", "$type": "dimension" },
+    "lg": { "$value": "24px", "$type": "dimension" },
+    "xl": { "$value": "32px", "$type": "dimension" },
+    "2xl": { "$value": "48px", "$type": "dimension" },
+    "3xl": { "$value": "64px", "$type": "dimension" },
+    "4xl": { "$value": "80px", "$type": "dimension" },
+    "section": { "$value": "100px", "$type": "dimension", "$description": "Vertical section padding" }
+  },
+  "borderRadius": {
+    "sm": { "$value": "6px", "$type": "dimension", "$description": "Buttons, small elements" },
+    "md": { "$value": "12px", "$type": "dimension", "$description": "Cards, containers" },
+    "lg": { "$value": "16px", "$type": "dimension" },
+    "full": { "$value": "9999px", "$type": "dimension", "$description": "Pills, avatars" }
+  },
+  "shadow": {
+    "card": {
+      "$value": "0 30px 80px rgba(0, 40, 100, 0.05)",
+      "$type": "shadow",
+      "$description": "Default card shadow — subtle blue-tinted"
+    },
+    "elevated": {
+      "$value": "0 10px 40px rgba(0, 40, 100, 0.08)",
+      "$type": "shadow",
+      "$description": "Hover/elevated state"
+    },
+    "soft": {
+      "$value": "0 5px 20px rgba(0, 0, 0, 0.05)",
+      "$type": "shadow"
+    }
+  }
+}
